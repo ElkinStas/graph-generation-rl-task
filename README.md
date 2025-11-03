@@ -80,7 +80,7 @@ powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
 ### 2. Clone and Navigate
 ```bash
 git clone https://github.com/ElkinStas/graph-generation-rl-task
-cd graph-generation-task
+cd graph-generation-rl-task
 ```
 
 ### 3. Set API Key
