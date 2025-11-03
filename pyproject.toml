@@ -1,0 +1,10 @@
+[project]
+name = "graph-generation-task"
+version = "0.1.0"
+description = "RL training task: graph generation with constrained network topology metrics"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.67.0",
+    "networkx>=3.0",
+]
